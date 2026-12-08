@@ -53,9 +53,6 @@ const ContactSection = () => {
           <h2 id="contact-heading" className="headline m-0 text-[36px] leading-[1.05] text-[var(--color-text-primary)] sm:text-5xl">
             Philosophy, fitness, technology, or life? Let&apos;s talk.
           </h2>
-          <p className="m-0 text-[15px] text-[var(--color-text-subtle)]">
-            I love to chat about anything and everything.
-          </p>
           <div className="flex flex-wrap gap-2 pt-1.5">
             {contactLinks.map(({ icon: Icon, value, href }) => (
               <a
